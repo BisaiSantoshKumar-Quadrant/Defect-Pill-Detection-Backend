@@ -1,0 +1,102 @@
+[
+  {
+    "status": "ACCEPTED",
+    "filename": "20260515_162157_241758_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg",
+    "total_pills": 10,
+    "good_pills": 10,
+    "defective_pills": 0,
+    "total_strips": 1,
+    "defect_percentage": 0.0,
+    "defect_detected": false,
+    "confidence_scores": [
+      0.93,
+      0.93,
+      0.92,
+      0.92,
+      0.92,
+      0.92,
+      0.92,
+      0.92,
+      0.91,
+      0.91
+    ],
+    "inspection_time": "2026-05-15 16:21:58.053603",
+    "batch_name": "batch_2026-05-15_16-21-58",
+    "saved_image": "20260515_162157_241758_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg"
+  },
+  {
+    "status": "ACCEPTED",
+    "filename": "20260515_162157_786290_20250224_154156_jpg.rf.31e14521b08318dc5aedf2abb9de12d5.jpg",
+    "total_pills": 10,
+    "good_pills": 10,
+    "defective_pills": 0,
+    "total_strips": 1,
+    "defect_percentage": 0.0,
+    "defect_detected": false,
+    "confidence_scores": [
+      0.92,
+      0.91,
+      0.91,
+      0.91,
+      0.91,
+      0.91,
+      0.91,
+      0.91,
+      0.9,
+      0.9
+    ],
+    "inspection_time": "2026-05-15 16:21:58.820589",
+    "batch_name": "batch_2026-05-15_16-21-58",
+    "saved_image": "20260515_162157_786290_20250224_154156_jpg.rf.31e14521b08318dc5aedf2abb9de12d5.jpg"
+  },
+  {
+    "status": "REJECTED",
+    "filename": "20260515_162158_322922_20250225_161552_jpg.rf.81dd50ee5878b852a3f2ce3a5e57f3f8.jpg",
+    "total_pills": 10,
+    "good_pills": 8,
+    "defective_pills": 2,
+    "total_strips": 1,
+    "defect_percentage": 20.0,
+    "defect_detected": true,
+    "confidence_scores": [
+      0.93,
+      0.93,
+      0.93,
+      0.93,
+      0.92,
+      0.92,
+      0.92,
+      0.92,
+      0.91,
+      0.9
+    ],
+    "inspection_time": "2026-05-15 16:21:59.743871",
+    "batch_name": "batch_2026-05-15_16-21-58",
+    "saved_image": "20260515_162158_322922_20250225_161552_jpg.rf.81dd50ee5878b852a3f2ce3a5e57f3f8.jpg"
+  },
+  {
+    "status": "REJECTED",
+    "filename": "20260515_162158_855555_20250225_162846_jpg.rf.eacb25b742582684c8e682269e00fb0c.jpg",
+    "total_pills": 10,
+    "good_pills": 8,
+    "defective_pills": 2,
+    "total_strips": 1,
+    "defect_percentage": 20.0,
+    "defect_detected": true,
+    "confidence_scores": [
+      0.94,
+      0.94,
+      0.94,
+      0.94,
+      0.94,
+      0.94,
+      0.93,
+      0.93,
+      0.91,
+      0.89
+    ],
+    "inspection_time": "2026-05-15 16:22:00.668685",
+    "batch_name": "batch_2026-05-15_16-21-58",
+    "saved_image": "20260515_162158_855555_20250225_162846_jpg.rf.eacb25b742582684c8e682269e00fb0c.jpg"
+  }
+]

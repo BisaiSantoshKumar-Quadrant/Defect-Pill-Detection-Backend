@@ -1,0 +1,27 @@
+[
+  {
+    "status": "ACCEPTED",
+    "filename": "20260515_162017_886017_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg",
+    "total_pills": 10,
+    "good_pills": 10,
+    "defective_pills": 0,
+    "total_strips": 1,
+    "defect_percentage": 0.0,
+    "defect_detected": false,
+    "confidence_scores": [
+      0.93,
+      0.93,
+      0.92,
+      0.92,
+      0.92,
+      0.92,
+      0.92,
+      0.92,
+      0.91,
+      0.91
+    ],
+    "inspection_time": "2026-05-15 16:20:59.360101",
+    "batch_name": "batch_2026-05-15_16-20-59",
+    "saved_image": "20260515_162017_886017_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg"
+  }
+]

@@ -1,0 +1,210 @@
+{
+    "header": {
+        "total_images": 20,
+        "passed": 10,
+        "failed": 10,
+        "batch_accuracy": 50.0
+    },
+    "images": [
+        {
+            "image_name": "ACCEPTED_20260515_162059_342091_20260515_162017_886017_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:20:59.358104",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_162059_904709_20260515_162018_458163_20250224_154156_jpg.rf.31e14521b08318dc5aedf2abb9de12d5.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:20:59.923710",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "REJECTED_20260515_162100_836324_20260515_162019_028049_20250225_161552_jpg.rf.81dd50ee5878b852a3f2ce3a5e57f3f8.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:21:00.853372",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "REJECTED_20260515_162101_462834_20260515_162019_588415_20250225_162846_jpg.rf.eacb25b742582684c8e682269e00fb0c.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:21:01.480370",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_162131_729924_20260515_162131_031681_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:21:31.744922",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_162132_310227_20260515_162131_573608_20250224_154156_jpg.rf.31e14521b08318dc5aedf2abb9de12d5.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:21:32.330230",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "REJECTED_20260515_162133_105089_20260515_162132_113758_20250225_161552_jpg.rf.81dd50ee5878b852a3f2ce3a5e57f3f8.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:21:33.121816",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "REJECTED_20260515_162133_828772_20260515_162132_666152_20250225_162846_jpg.rf.eacb25b742582684c8e682269e00fb0c.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:21:33.846726",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_162158_033167_20260515_162157_241758_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:21:58.051878",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_162158_790703_20260515_162157_786290_20250224_154156_jpg.rf.31e14521b08318dc5aedf2abb9de12d5.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:21:58.818568",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "REJECTED_20260515_162159_718629_20260515_162158_322922_20250225_161552_jpg.rf.81dd50ee5878b852a3f2ce3a5e57f3f8.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:21:59.741856",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "REJECTED_20260515_162200_641726_20260515_162158_855555_20250225_162846_jpg.rf.eacb25b742582684c8e682269e00fb0c.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:22:00.665323",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_163057_581674_20260515_163056_825966_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:30:57.601663",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_163058_417459_20260515_163057_363065_20250224_154156_jpg.rf.31e14521b08318dc5aedf2abb9de12d5.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:30:58.442502",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "REJECTED_20260515_163059_152963_20260515_163057_943332_20250225_161552_jpg.rf.81dd50ee5878b852a3f2ce3a5e57f3f8.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:30:59.176595",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "REJECTED_20260515_163059_875245_20260515_163058_483763_20250225_162846_jpg.rf.eacb25b742582684c8e682269e00fb0c.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:30:59.899108",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_163108_317152_20260515_163107_582626_20250224_153215_jpg.rf.a792d1918b2ff346cc1748250842d425.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:31:08.335237",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "ACCEPTED_20260515_163109_153556_20260515_163108_122996_20250224_154156_jpg.rf.31e14521b08318dc5aedf2abb9de12d5.jpg",
+            "status": "ACCEPTED",
+            "processed_time": "2026-05-15 16:31:09.179479",
+            "yield_percentage": 100.0,
+            "good_pills": 10,
+            "defective_pills": 0,
+            "total_pills": 10,
+            "defect_percentage": 0.0
+        },
+        {
+            "image_name": "REJECTED_20260515_163109_871186_20260515_163108_665251_20250225_161552_jpg.rf.81dd50ee5878b852a3f2ce3a5e57f3f8.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:31:09.898216",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        },
+        {
+            "image_name": "REJECTED_20260515_163110_603200_20260515_163109_201189_20250225_162846_jpg.rf.eacb25b742582684c8e682269e00fb0c.jpg",
+            "status": "REJECTED",
+            "processed_time": "2026-05-15 16:31:10.628985",
+            "yield_percentage": 80.0,
+            "good_pills": 8,
+            "defective_pills": 2,
+            "total_pills": 10,
+            "defect_percentage": 20.0
+        }
+    ]
+}
